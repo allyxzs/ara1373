@@ -1,0 +1,86 @@
+{
+  "fictional": true,
+  "start": "a",
+  "goal": "f",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Example Language A (fictional)",
+      "region": "north (fictional)"
+    },
+    {
+      "id": "b",
+      "label": "Example Language B (fictional)",
+      "region": "north (fictional)"
+    },
+    {
+      "id": "c",
+      "label": "Example Language C (fictional)",
+      "region": "central (fictional)"
+    },
+    {
+      "id": "d",
+      "label": "Example Language D (fictional)",
+      "region": "east (fictional)"
+    },
+    {
+      "id": "e",
+      "label": "Example Language E (fictional)",
+      "region": "south (fictional)"
+    },
+    {
+      "id": "f",
+      "label": "Example Language F (fictional)",
+      "region": "south (fictional)"
+    },
+    {
+      "id": "g",
+      "label": "Example Language G (fictional)",
+      "region": "island (fictional)"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "kind": "shared_theme (fictional)",
+      "weight": 4
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "kind": "geography (fictional)",
+      "weight": 3
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "kind": "contact (fictional)",
+      "weight": 5
+    },
+    {
+      "from": "b",
+      "to": "e",
+      "kind": "shared_theme (fictional)",
+      "weight": 2
+    },
+    {
+      "from": "e",
+      "to": "c",
+      "kind": "geography (fictional)",
+      "weight": 3
+    },
+    {
+      "from": "c",
+      "to": "f",
+      "kind": "contact (fictional)",
+      "weight": 4
+    },
+    {
+      "from": "e",
+      "to": "f",
+      "kind": "shared_theme (fictional)",
+      "weight": 5
+    }
+  ]
+}
